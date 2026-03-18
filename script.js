@@ -1,4 +1,4 @@
-açert("hello world");
+alert("hello world");
 let Pessoas = Number(prompt("Insira a quantidade de pessoas em marte"));
 const consumoDiario = 15; //litros por pessoa.
 
